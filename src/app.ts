@@ -18,9 +18,21 @@ app.get("/api/health", (_request, response) => {
   });
 });
 
+app.get("/api/health2", (_request, response) => {
+  response.json({
+    status: "ok",
+  });
+});
+
 app.get("/api/hello", (_request, response) => {
   response.json({
     message: "Hello, world!",
+  });
+});
+
+app.get("/api/version", (_request, response) => {
+  response.json({
+    version: process.env.APP_VERSION ?? "development",
   });
 });
 
