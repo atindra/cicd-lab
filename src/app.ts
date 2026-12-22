@@ -21,6 +21,9 @@ app.get("/api/health", (_request, response) => {
 app.get("/api/health2", (_request, response) => {
   response.json({
     status: "ok",
+app.get("/api/hello", (_request, response) => {
+  response.json({
+    message: "Hello, world!",
   });
 });
 
